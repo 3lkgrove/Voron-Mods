@@ -1,6 +1,8 @@
 # Fan Breakout Board
 Coming Soon!
 
+![PCB IMAGE](images/3D_ISO.jpg)
+
 ## BOM
 | Item No. | Description | QTY |
 | --- | ---| --- |
