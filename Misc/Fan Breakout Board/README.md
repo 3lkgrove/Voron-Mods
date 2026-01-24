@@ -8,6 +8,4 @@ This is a simple fan breakout board that allow one input and up to four outputs.
 | --- | ---| --- |
 | 1 | JST XH 2.5 2 PIN HEADER | 5 |
 
-## Licensing
-
 Copyright (c) 2026 3LKGROVE
